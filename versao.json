@@ -1,0 +1,27 @@
+{
+ "v": 372,
+ "arquivo": "Nikos-Hideout-V372-setup.exe",
+ "bytes": 5395782,
+ "sha256": "a1f83fe67ecc1074065dfa562f254f8bd117e3b6d6dad7c1965959e91b7b2b95",
+ "notas": [
+  "O programa se atualiza sozinho",
+  "Tema claro sem as linhas de monitor antigo",
+  "Textos colados corrigidos em Configurações"
+ ],
+ "tudo": [
+  {
+   "t": "NOVIDADES",
+   "i": [
+    "O programa baixa as versões novas sozinho e avisa numa faixa acima do menu",
+    "Duas chaves em Configurações → Conexões: baixar sozinho e instalar sempre ao fechar"
+   ]
+  },
+  {
+   "t": "CORREÇÕES",
+   "i": [
+    "Tema claro: as linhas de monitor antigo ficavam fortes demais",
+    "Configurações → Conexões: nome e valor apareciam colados"
+   ]
+  }
+ ]
+}
