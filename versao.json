@@ -1,26 +1,30 @@
 {
- "v": 372,
- "arquivo": "Nikos-Hideout-V372-setup.exe",
- "bytes": 5395782,
- "sha256": "a1f83fe67ecc1074065dfa562f254f8bd117e3b6d6dad7c1965959e91b7b2b95",
+ "v": 373,
+ "arquivo": "Nikos-Hideout-V373-setup.exe",
+ "bytes": 5421532,
+ "sha256": "e7d1b7841d4f85ed2e14493ad415d8ca916937e4caea41b2cf95982fcdcf8539",
  "notas": [
-  "O programa se atualiza sozinho",
-  "Tema claro sem as linhas de monitor antigo",
-  "Textos colados corrigidos em Configurações"
+  "As últimas 5 telas antigas agora são 2.0",
+  "Sessão de imagens com a imagem na largura toda",
+  "Assinaturas: pausar 1 mês e custo por sessão"
  ],
  "tudo": [
   {
    "t": "NOVIDADES",
    "i": [
-    "O programa baixa as versões novas sozinho e avisa numa faixa acima do menu",
-    "Duas chaves em Configurações → Conexões: baixar sozinho e instalar sempre ao fechar"
+    "Assinaturas (Futuro, tecla 4): contagem até a próxima cobrança, cobranças dos próximos 30 dias, gasto por mês e por categoria.",
+    "Pausar 1 mês: a cobrança daquele mês sai da previsão.",
+    "Uso: quantas sessões você fez no mês e quanto custou cada uma.",
+    "Gerador de assuntos (Projetos, tecla 3): trave o que gostou e sorteie o resto com espaço.",
+    "Sessão de imagens (Estudos, tecla 2): imagem na largura toda, uma coluna só, sem filtro.",
+    "Diário de arte (Estudos, tecla 3): notas clicáveis, três perguntas e evolução.",
+    "Mentoria (Estudos, tecla 4): próxima sessão em contagem, foco, tarefas e custo por hora."
    ]
   },
   {
    "t": "CORREÇÕES",
    "i": [
-    "Tema claro: as linhas de monitor antigo ficavam fortes demais",
-    "Configurações → Conexões: nome e valor apareciam colados"
+    "Mentoria: tarefas já entregues apareciam antes das que faltam."
    ]
   }
  ]
