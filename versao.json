@@ -1,30 +1,31 @@
 {
- "v": 373,
- "arquivo": "Nikos-Hideout-V373-setup.exe",
- "bytes": 5421532,
- "sha256": "e7d1b7841d4f85ed2e14493ad415d8ca916937e4caea41b2cf95982fcdcf8539",
+ "v": 374,
+ "arquivo": "Nikos-Hideout-V374-setup.exe",
+ "bytes": 5441879,
+ "sha256": "1caeacababb979a30f8677e587dc6d20233e965853efba3268be5a68ab4d0cd6",
  "notas": [
-  "As últimas 5 telas antigas agora são 2.0",
-  "Sessão de imagens com a imagem na largura toda",
-  "Assinaturas: pausar 1 mês e custo por sessão"
+  "Versão leve: branco, cinza e laranja, com o menu embaixo",
+  "Telas novas: Hoje, Semana, Mês, Entrada, Planejar o dia e Tarefa",
+  "O visual anterior continua em Ajustes, Aparência"
  ],
  "tudo": [
   {
    "t": "NOVIDADES",
    "i": [
-    "Assinaturas (Futuro, tecla 4): contagem até a próxima cobrança, cobranças dos próximos 30 dias, gasto por mês e por categoria.",
-    "Pausar 1 mês: a cobrança daquele mês sai da previsão.",
-    "Uso: quantas sessões você fez no mês e quanto custou cada uma.",
-    "Gerador de assuntos (Projetos, tecla 3): trave o que gostou e sorteie o resto com espaço.",
-    "Sessão de imagens (Estudos, tecla 2): imagem na largura toda, uma coluna só, sem filtro.",
-    "Diário de arte (Estudos, tecla 3): notas clicáveis, três perguntas e evolução.",
-    "Mentoria (Estudos, tecla 4): próxima sessão em contagem, foco, tarefas e custo por hora."
+    "Versão leve: abre no claro e tem também o escuro. O menu fica embaixo e chega a todas as telas.",
+    "Hoje: o que fazer agora, 3 prioridades, a agenda do dia e o resto do dia em poucas linhas.",
+    "Semana: arraste as tarefas de um dia para o outro. As que estão sem dia ficam no topo.",
+    "Mês: compromissos, entregas, contas, posts e tarefas no mesmo calendário, com filtros, resumo e metas do mês.",
+    "Entrada (tecla N): escreva do seu jeito, como “enviar capa sexta 15h”, e o programa entende dia e hora.",
+    "Planejar o dia: decida o que ficou para trás, escolha até 3 prioridades e encaixe nos horários.",
+    "Tarefa aberta: dia, hora, duração, passos, anotação e tempo gasto."
    ]
   },
   {
-   "t": "CORREÇÕES",
+   "t": "IMPORTANTE",
    "i": [
-    "Mentoria: tarefas já entregues apareciam antes das que faltam."
+    "As outras telas já usam as cores leves e o menu novo, mas o desenho delas muda nas próximas versões.",
+    "Nada foi removido. Para voltar: Ajustes, Aparência, tema Central de comando."
    ]
   }
  ]
