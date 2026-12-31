@@ -1,31 +1,40 @@
 {
- "v": 374,
- "arquivo": "Nikos-Hideout-V374-setup.exe",
- "bytes": 5441879,
- "sha256": "1caeacababb979a30f8677e587dc6d20233e965853efba3268be5a68ab4d0cd6",
+ "v": 375,
+ "arquivo": "Nikos-Hideout-V375-setup.exe",
+ "bytes": 5447627,
+ "sha256": "7ef2bceadb87311cccd0f45cc897f07d5aa6f768fd0f976f53cf6b18983e4512",
  "notas": [
-  "Versão leve: branco, cinza e laranja, com o menu embaixo",
-  "Telas novas: Hoje, Semana, Mês, Entrada, Planejar o dia e Tarefa",
-  "O visual anterior continua em Ajustes, Aparência"
+  "O desenho antigo voltou, com o menu na lateral",
+  "As novidades da Central ficam na aba Painel de cada tela",
+  "Correção da janela sem botão de fechar em tela cheia"
  ],
  "tudo": [
   {
    "t": "NOVIDADES",
    "i": [
-    "Versão leve: abre no claro e tem também o escuro. O menu fica embaixo e chega a todas as telas.",
-    "Hoje: o que fazer agora, 3 prioridades, a agenda do dia e o resto do dia em poucas linhas.",
-    "Semana: arraste as tarefas de um dia para o outro. As que estão sem dia ficam no topo.",
-    "Mês: compromissos, entregas, contas, posts e tarefas no mesmo calendário, com filtros, resumo e metas do mês.",
-    "Entrada (tecla N): escreva do seu jeito, como “enviar capa sexta 15h”, e o programa entende dia e hora.",
-    "Planejar o dia: decida o que ficou para trás, escolha até 3 prioridades e encaixe nos horários.",
-    "Tarefa aberta: dia, hora, duração, passos, anotação e tempo gasto."
+    "Desenho clássico de volta: menu na lateral, a barra do topo e as telas de antes.",
+    "Painel: botão no topo das telas que traz os gráficos, o comando escrito, as previsões e as fichas da Central, com a cara do clássico.",
+    "Computador: processador, memória e temperatura agora têm lugar no menu lateral.",
+    "Desenho do programa: em Ajustes, Aparência, escolha entre Clássico, Central de comando e Leve."
+   ]
+  },
+  {
+   "t": "MELHORIAS",
+   "i": [
+    "A sala de foco abre na versão completa também no desenho clássico."
+   ]
+  },
+  {
+   "t": "CORREÇÕES",
+   "i": [
+    "Em tela cheia, fora da Central, a janela ficava sem botão de fechar e sem o F11. Agora ela volta à moldura do Windows e o F11 funciona."
    ]
   },
   {
    "t": "IMPORTANTE",
    "i": [
-    "As outras telas já usam as cores leves e o menu novo, mas o desenho delas muda nas próximas versões.",
-    "Nada foi removido. Para voltar: Ajustes, Aparência, tema Central de comando."
+    "O programa abre no tema Padrão escuro. Se usava outro, escolha de novo em Ajustes, Aparência.",
+    "Nada foi removido."
    ]
   }
  ]
