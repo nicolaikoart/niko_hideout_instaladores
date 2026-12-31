@@ -1,40 +1,37 @@
 {
- "v": 375,
- "arquivo": "Nikos-Hideout-V375-setup.exe",
- "bytes": 5447627,
- "sha256": "7ef2bceadb87311cccd0f45cc897f07d5aa6f768fd0f976f53cf6b18983e4512",
+ "v": 376,
+ "arquivo": "Nikos-Hideout-V376-setup.exe",
+ "bytes": 6100522,
+ "sha256": "6e354602bf93896f726899d4ed4fc7440cbb79f2c118e15a9177bbff083d0b6a",
  "notas": [
-  "O desenho antigo voltou, com o menu na lateral",
-  "As novidades da Central ficam na aba Painel de cada tela",
-  "Correção da janela sem botão de fechar em tela cheia"
+  "O Compass agora faz parte do Hideout: Semana, Rumos, Portfólio novo e Decisões",
+  "Conta e cartão separados por pessoa, com a visão da casa toda",
+  "Vagas com nota em Prospectar"
  ],
  "tudo": [
   {
    "t": "NOVIDADES",
    "i": [
-    "Desenho clássico de volta: menu na lateral, a barra do topo e as telas de antes.",
-    "Painel: botão no topo das telas que traz os gráficos, o comando escrito, as previsões e as fichas da Central, com a cara do clássico.",
-    "Computador: processador, memória e temperatura agora têm lugar no menu lateral.",
-    "Desenho do programa: em Ajustes, Aparência, escolha entre Clássico, Central de comando e Leve."
-   ]
-  },
-  {
-   "t": "MELHORIAS",
-   "i": [
-    "A sala de foco abre na versão completa também no desenho clássico."
+    "Compass: item novo no menu, com três jogadas para a semana, rumos de carreira, plano do portfólio novo e decisões.",
+    "Importar extrato: o programa pergunta de quem é cada arquivo.",
+    "Panorama, Por pessoa: quanto entrou, saiu e sobrou para a casa toda e para cada um.",
+    "Financeiro: Fechar o mês e Posso comprar?.",
+    "Prospectar, Vagas: nota de 0 a 100 e o motivo de cada descarte."
    ]
   },
   {
    "t": "CORREÇÕES",
    "i": [
-    "Em tela cheia, fora da Central, a janela ficava sem botão de fechar e sem o F11. Agora ela volta à moldura do Windows e o F11 funciona."
+    "Todo Pix enviado recebia a mesma categoria.",
+    "O pagamento da fatura do cartão contava como renda.",
+    "Número da agência virava Transporte e Mercado Pago virava Alimentação."
    ]
   },
   {
    "t": "IMPORTANTE",
    "i": [
-    "O programa abre no tema Padrão escuro. Se usava outro, escolha de novo em Ajustes, Aparência.",
-    "Nada foi removido."
+    "Em Configurações, Trabalho, preencha o nome no banco de cada pessoa para reconhecer o Pix entre vocês.",
+    "Se já importou faturas antes, veja Fechar o mês e clique em Tirar no pagamento que entrou como renda."
    ]
   }
  ]
