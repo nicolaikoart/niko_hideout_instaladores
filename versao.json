@@ -1,37 +1,33 @@
 {
- "v": 376,
- "arquivo": "Nikos-Hideout-V376-setup.exe",
- "bytes": 6100522,
- "sha256": "6e354602bf93896f726899d4ed4fc7440cbb79f2c118e15a9177bbff083d0b6a",
+ "v": 377,
+ "arquivo": "Nikos-Hideout-V377-setup.exe",
+ "bytes": 5654394,
+ "sha256": "c6e5fcb9333aad2825922f8fedb9a3a3a9a3c5e98260f3361a6e36b553a6ca4b",
  "notas": [
-  "O Compass agora faz parte do Hideout: Semana, Rumos, Portfólio novo e Decisões",
-  "Conta e cartão separados por pessoa, com a visão da casa toda",
-  "Vagas com nota em Prospectar"
+  "Janela de atualização legível no Clássico e no Leve",
+  "Menu da Central sem nada cobrindo os nomes",
+  "Compass no menu do Leve"
  ],
  "tudo": [
   {
-   "t": "NOVIDADES",
-   "i": [
-    "Compass: item novo no menu, com três jogadas para a semana, rumos de carreira, plano do portfólio novo e decisões.",
-    "Importar extrato: o programa pergunta de quem é cada arquivo.",
-    "Panorama, Por pessoa: quanto entrou, saiu e sobrou para a casa toda e para cada um.",
-    "Financeiro: Fechar o mês e Posso comprar?.",
-    "Prospectar, Vagas: nota de 0 a 100 e o motivo de cada descarte."
-   ]
-  },
-  {
    "t": "CORREÇÕES",
    "i": [
-    "Todo Pix enviado recebia a mesma categoria.",
-    "O pagamento da fatura do cartão contava como renda.",
-    "Número da agência virava Transporte e Mercado Pago virava Alimentação."
+    "A janela que explica a atualização aparecia sem fundo e ilegível no Clássico e no Leve. Agora segue as cores do desenho em uso.",
+    "Na Central, uma faixa cobria os nomes dos botões do menu.",
+    "Na Central com a tela deitada, cartões do Compass e do Por pessoa eram cortados entre duas colunas."
    ]
   },
   {
-   "t": "IMPORTANTE",
+   "t": "MELHORIAS",
    "i": [
-    "Em Configurações, Trabalho, preencha o nome no banco de cada pessoa para reconhecer o Pix entre vocês.",
-    "Se já importou faturas antes, veja Fechar o mês e clique em Tirar no pagamento que entrou como renda."
+    "O Compass aparece no menu do Leve, em Dia a dia.",
+    "O instalador não leva mais nome de pessoas nem artes."
+   ]
+  },
+  {
+   "t": "O QUE FAZER",
+   "i": [
+    "Em Compass, Portfólio novo, clique em Trazer as artes e escolha o arquivo artes-do-portfolio.json. Só precisa uma vez."
    ]
   }
  ]
