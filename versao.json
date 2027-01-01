@@ -1,33 +1,30 @@
 {
- "v": 377,
- "arquivo": "Nikos-Hideout-V377-setup.exe",
- "bytes": 5654394,
- "sha256": "c6e5fcb9333aad2825922f8fedb9a3a3a9a3c5e98260f3361a6e36b553a6ca4b",
+ "v": 378,
+ "arquivo": "Nikos-Hideout-V378-setup.exe",
+ "bytes": 5657219,
+ "sha256": "42ab800297ce6aa992d34680a06f41471a2cf778e771cb73ec8162c8bd429e0f",
  "notas": [
-  "Janela de atualização legível no Clássico e no Leve",
-  "Menu da Central sem nada cobrindo os nomes",
-  "Compass no menu do Leve"
+  "Menu embaixo no desenho clássico",
+  "Vagas com nota na Central e no Painel"
  ],
  "tudo": [
   {
+   "t": "NOVIDADES",
+   "i": [
+    "Menu embaixo no Clássico: as seções em cima e as telas da seção aberta logo abaixo.",
+    "Vagas com nota em Prospectar, na Central e no Painel: a nota, de onde vem, se aceita o Brasil e por que as outras ficaram fora."
+   ]
+  },
+  {
    "t": "CORREÇÕES",
    "i": [
-    "A janela que explica a atualização aparecia sem fundo e ilegível no Clássico e no Leve. Agora segue as cores do desenho em uso.",
-    "Na Central, uma faixa cobria os nomes dos botões do menu.",
-    "Na Central com a tela deitada, cartões do Compass e do Por pessoa eram cortados entre duas colunas."
+    "A posição Inferior do menu, em Ajustes, jogava o menu para o topo."
    ]
   },
   {
-   "t": "MELHORIAS",
+   "t": "IMPORTANTE",
    "i": [
-    "O Compass aparece no menu do Leve, em Dia a dia.",
-    "O instalador não leva mais nome de pessoas nem artes."
-   ]
-  },
-  {
-   "t": "O QUE FAZER",
-   "i": [
-    "Em Compass, Portfólio novo, clique em Trazer as artes e escolha o arquivo artes-do-portfolio.json. Só precisa uma vez."
+    "Para voltar o menu à lateral: Ajustes, Aparência, Menu."
    ]
   }
  ]
